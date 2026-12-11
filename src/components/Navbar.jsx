@@ -4,7 +4,8 @@
 //  En celular muestra un botón de menú (hamburguesa).
 // ============================================================
 import { useEffect, useState } from 'react'
-import { Menu, X, MessageCircle } from 'lucide-react'
+import { Menu, X } from 'lucide-react'
+import IconoWhatsApp from './IconoWhatsApp'
 import logo from '../assets/logo-origenes.webp'
 import { navegacion, contacto } from '../data/site'
 import './Navbar.css'
@@ -38,7 +39,7 @@ export default function Navbar() {
             <a key={item.id} href={`#${item.id}`} onClick={cerrar}>{item.texto}</a>
           ))}
           <a className="btn btn--amarillo nav__cta" href={contacto.whatsapp} target="_blank" rel="noopener noreferrer">
-            <MessageCircle size={18} aria-hidden="true" /> Consultar
+            <IconoWhatsApp size={18} aria-hidden="true" /> Consultar
           </a>
         </nav>
 

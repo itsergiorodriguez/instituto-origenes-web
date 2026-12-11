@@ -3,11 +3,12 @@
 //  Los cursos salen de la lista "cursos" en site.js:
 //  si Julián abre un curso nuevo, se agrega ahí y aparece solo.
 // ============================================================
-import { CalendarDays, Clock, MapPin, Users, MessageCircle } from 'lucide-react'
+import { CalendarDays, Clock, MapPin, Users } from 'lucide-react'
+
 import Icono from './Icono'
 import { cursos, materias, contacto } from '../data/site'
 import './Curso.css'
-
+import IconoWhatsApp from './IconoWhatsApp'
 export default function Curso() {
   return (
     <section id="curso" className="banda banda--crema">
@@ -44,7 +45,7 @@ export default function Curso() {
             </div>
             <p className="ficha__estado"><CalendarDays size={18} aria-hidden="true" /> {c.estado}</p>
             <a className="btn btn--amarillo ficha__btn" href={contacto.whatsapp} target="_blank" rel="noopener noreferrer">
-              <MessageCircle size={20} aria-hidden="true" /> Consultá por cupos
+              <IconoWhatsApp size={20} aria-hidden="true" /> Consultá por cupos
             </a>
           </aside>
         ))}

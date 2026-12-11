@@ -5,7 +5,8 @@
 //  y fórmulas flotando (las tres ciencias del curso).
 // ============================================================
 import { useEffect, useRef } from 'react'
-import { MessageCircle, ArrowDown, Users, MapPin, Sparkles } from 'lucide-react'
+import { ArrowDown, Users, MapPin, Sparkles } from 'lucide-react'
+import IconoWhatsApp from './IconoWhatsApp'
 import logo from '../assets/logo-origenes.webp'
 import { contacto } from '../data/site'
 import './Hero.css'
@@ -44,7 +45,7 @@ export default function Hero() {
           </p>
           <div className="hero__botones">
             <a className="btn btn--amarillo" href={contacto.whatsapp} target="_blank" rel="noopener noreferrer">
-              <MessageCircle size={20} aria-hidden="true" /> Escribinos por WhatsApp
+              <IconoWhatsApp size={20} aria-hidden="true" /> Escribinos por WhatsApp
             </a>
             <a className="btn btn--borde" href="#curso">
               Conocé el curso <ArrowDown size={18} aria-hidden="true" />

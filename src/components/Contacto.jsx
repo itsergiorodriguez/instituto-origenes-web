@@ -1,7 +1,8 @@
 // ============================================================
 //  Contacto + Footer + botón flotante de WhatsApp
 // ============================================================
-import { MessageCircle, MapPin } from 'lucide-react'
+import {  MapPin } from 'lucide-react'
+import IconoWhatsApp from './IconoWhatsApp'
 import Instagram from './IconoInstagram'
 import logo from '../assets/logo-origenes.webp'
 import { contacto, navegacion } from '../data/site'
@@ -15,7 +16,7 @@ export function Contacto() {
         <p>Contanos qué carrera querés estudiar y te ayudamos a llegar preparado.</p>
         <div className="contacto__botones">
           <a className="btn btn--amarillo" href={contacto.whatsapp} target="_blank" rel="noopener noreferrer">
-            <MessageCircle size={20} aria-hidden="true" /> Escribinos por WhatsApp
+            <IconoWhatsApp size={20} aria-hidden="true" /> Escribinos por WhatsApp
           </a>
           <a className="btn btn--borde" href={contacto.instagram} target="_blank" rel="noopener noreferrer">
             <Instagram size={20} /> {contacto.instagramUser}
@@ -47,7 +48,7 @@ export function Footer() {
 export function WhatsAppFlotante() {
   return (
     <a className="wa-flotante" href={contacto.whatsapp} target="_blank" rel="noopener noreferrer" aria-label="Escribinos por WhatsApp">
-      <MessageCircle size={30} aria-hidden="true" />
+      <IconoWhatsApp size={30} aria-hidden="true" />
     </a>
   )
 }
