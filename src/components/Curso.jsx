@@ -1,30 +1,36 @@
 // ============================================================
-//  Curso — la ficha del curso y las materias
+//  Curso — qué incluye el curso + la ficha con los datos
 //  Los cursos salen de la lista "cursos" en site.js:
 //  si Julián abre un curso nuevo, se agrega ahí y aparece solo.
 // ============================================================
-import { CalendarDays, Clock, MapPin, Users } from 'lucide-react'
-
-import Icono from './Icono'
-import { cursos, materias, contacto } from '../data/site'
-import './Curso.css'
+import { CalendarDays, Clock, MapPin, Users, Target, NotebookPen, LineChart } from 'lucide-react'
 import IconoWhatsApp from './IconoWhatsApp'
+import { cursos, contacto } from '../data/site'
+import './Curso.css'
+
+const incluye = [
+  { Icono: Users, titulo: 'Grupos reducidos', texto: 'Pocos alumnos por grupo para atender a cada uno.' },
+  { Icono: Target, titulo: 'Base para cualquier carrera', texto: 'Los contenidos que piden todos los ingresos de ciencias.' },
+  { Icono: NotebookPen, titulo: 'Práctica guiada', texto: 'Ejercicios en clase desde el primer día.' },
+  { Icono: LineChart, titulo: 'Seguimiento', texto: 'Vemos tu avance y reforzamos donde hace falta.' },
+]
+
 export default function Curso() {
   return (
     <section id="curso" className="banda banda--crema">
       <div className="contenedor curso">
-        <div className="curso__materias">
+        <div>
           <div className="encabezado reveal">
-            <h2>Tres ciencias, <span className="mano">una base sólida</span></h2>
+            <h2>Un curso, <span className="mano">una base sólida</span></h2>
             <p>Repasamos y afianzamos los temas que todos los ingresos de carreras científicas dan por sabidos.</p>
           </div>
-          <div className="materias">
-            {materias.map((m, i) => (
-              <article key={m.nombre} className={`materia reveal ${m.opcional ? 'materia--opcional' : ''}`} style={{ transitionDelay: `${i * 80}ms` }}>
-                <div className="materia__icono"><Icono nombre={m.icono} size={28} /></div>
+          <div className="incluye">
+            {incluye.map(({ Icono, titulo, texto }, i) => (
+              <article key={titulo} className="incluye__item reveal" style={{ transitionDelay: `${i * 80}ms` }}>
+                <div className="incluye__icono"><Icono size={26} strokeWidth={1.8} aria-hidden="true" /></div>
                 <div>
-                  <h3>{m.nombre}</h3>
-                  <p>{m.detalle}</p>
+                  <h3>{titulo}</h3>
+                  <p>{texto}</p>
                 </div>
               </article>
             ))}
@@ -45,7 +51,7 @@ export default function Curso() {
             </div>
             <p className="ficha__estado"><CalendarDays size={18} aria-hidden="true" /> {c.estado}</p>
             <a className="btn btn--amarillo ficha__btn" href={contacto.whatsapp} target="_blank" rel="noopener noreferrer">
-              <IconoWhatsApp size={20} aria-hidden="true" /> Consultá por cupos
+              <IconoWhatsApp size={20} /> Consultá por cupos
             </a>
           </aside>
         ))}

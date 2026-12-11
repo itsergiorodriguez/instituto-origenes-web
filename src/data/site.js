@@ -12,11 +12,13 @@ export const contacto = {
   whatsapp: 'https://wa.link/tvrr0p', // link de la bio de Instagram
   instagram: 'https://www.instagram.com/instituto.origenes/',
   instagramUser: '@instituto.origenes',
+  email: '', // ← poner acá el mail de la academia, por ejemplo 'contacto@institutoorigenes.com.ar'
   ubicacion: 'San Luis, Capital',
 }
 
 export const navegacion = [
   { id: 'diferencia', texto: 'Por qué Orígenes' },
+  { id: 'materias', texto: 'Materias' },
   { id: 'curso', texto: 'El curso' },
   { id: 'metodo', texto: 'Cómo trabajamos' },
   { id: 'experiencias', texto: 'Experiencias' },
@@ -54,12 +56,49 @@ export const perfiles = [
   { icono: 'adult', titulo: 'Querés retomar', texto: 'Pasaron años desde el secundario y hoy es tu momento de empezar una carrera.' },
 ]
 
-// Materias del curso
+// Materias del curso — cada una se muestra en su solapa,
+// presentada por el científico con la pose indicada.
+// pose: saludo | eureka | tubo | pizarron | lupa | iman
+// ayudante: true = aparece Patito Mat al lado
 export const materias = [
-  { icono: 'mate', nombre: 'Matemática', detalle: 'Álgebra, funciones y las herramientas que vas a usar en todas las ciencias.' },
-  { icono: 'fisica', nombre: 'Física', detalle: 'Cinemática, dinámica y energía, entendiendo el porqué de cada fórmula.' },
-  { icono: 'quimica', nombre: 'Química', detalle: 'Estructura de la materia, reacciones y cálculos con sentido.' },
-  { icono: 'bio', nombre: 'Biología', detalle: 'Según la carrera que elijas. Consultá disponibilidad.', opcional: true },
+  {
+    id: 'matematica',
+    nombre: 'Matemática',
+    pose: 'eureka',
+    frase: '¡La matemática es el idioma de todas las ciencias!',
+    detalle: 'La herramienta que vas a usar en Física, en Química y en toda la carrera.',
+    temas: ['Números y operaciones', 'Álgebra y ecuaciones', 'Funciones y gráficos', 'Trigonometría'],
+    pizarron: ['f(x) = 2x + 1', 'x² − 5x + 6 = 0'],
+    ayudante: true,
+  },
+  {
+    id: 'fisica',
+    nombre: 'Física',
+    pose: 'iman',
+    frase: '¿Por qué se mueven las cosas? ¡Vamos a descubrirlo!',
+    detalle: 'Entendemos el porqué de cada fórmula, sin memorizar.',
+    temas: ['Magnitudes y unidades', 'Cinemática', 'Dinámica y fuerzas', 'Trabajo y energía'],
+    pizarron: ['v = Δx / Δt', 'F = m · a'],
+  },
+  {
+    id: 'quimica',
+    nombre: 'Química',
+    pose: 'tubo',
+    frase: 'Todo lo que te rodea está hecho de química.',
+    detalle: 'De qué está hecha la materia y cómo se transforma.',
+    temas: ['Estructura atómica', 'Tabla periódica', 'Uniones químicas', 'Reacciones y estequiometría'],
+    pizarron: ['2H₂ + O₂ → 2H₂O', 'n = m / M'],
+  },
+  {
+    id: 'biologia',
+    nombre: 'Biología',
+    pose: 'lupa',
+    frase: 'La vida, vista de cerca, es fascinante.',
+    detalle: 'Según la carrera que elijas. Consultá disponibilidad.',
+    temas: ['La célula', 'Biomoléculas', 'Genética básica', 'Funciones vitales'],
+    pizarron: ['ADN → ARN → proteína'],
+    opcional: true,
+  },
 ]
 
 // Cursos disponibles — agregar uno nuevo es sumar un objeto a esta lista

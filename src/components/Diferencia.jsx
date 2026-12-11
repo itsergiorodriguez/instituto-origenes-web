@@ -8,7 +8,7 @@ import './Diferencia.css'
 
 export default function Diferencia() {
   return (
-    <section id="diferencia" className="banda banda--crema">cd
+    <section id="diferencia" className="banda banda--crema">
       <div className="contenedor">
         <div className="encabezado reveal">
           <h2>No somos el típico curso <span className="mano">de preparación</span></h2>

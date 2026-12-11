@@ -11,7 +11,7 @@
 .nav__cta { min-height: 44px; padding: 0 20px; font-size: 15px; }
 .nav__menu { display: none; background: none; border: 0; color: #fff; cursor: pointer; width: 44px; height: 44px; align-items: center; justify-content: center; }
 
-@media (max-width: 960px) {
+@media (max-width: 1100px) {
   .nav__menu { display: inline-flex; }
   .nav__links {
     position: absolute; top: 76px; left: 0; right: 0;

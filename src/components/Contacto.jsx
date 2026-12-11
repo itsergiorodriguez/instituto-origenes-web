@@ -1,7 +1,7 @@
 // ============================================================
 //  Contacto + Footer + botón flotante de WhatsApp
 // ============================================================
-import {  MapPin } from 'lucide-react'
+import { MapPin } from 'lucide-react'
 import IconoWhatsApp from './IconoWhatsApp'
 import Instagram from './IconoInstagram'
 import logo from '../assets/logo-origenes.webp'

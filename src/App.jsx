@@ -9,6 +9,7 @@ import Hero from './components/Hero'
 import Diferencia from './components/Diferencia'
 import Motivos from './components/Motivos'
 import ParaQuien from './components/ParaQuien'
+import Materias from './components/Materias'
 import Curso from './components/Curso'
 import Metodo from './components/Metodo'
 import Experiencias from './components/Experiencias'
@@ -27,6 +28,7 @@ export default function App() {
         <Diferencia />
         <Motivos />
         <ParaQuien />
+        <Materias />
         <Curso />
         <Metodo />
         <Experiencias />
