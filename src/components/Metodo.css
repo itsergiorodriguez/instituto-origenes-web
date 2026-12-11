@@ -1,0 +1,33 @@
+.camino { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 24px; position: relative; }
+/* La línea punteada que une las etapas */
+.camino::before {
+  content: ''; position: absolute; top: 15px; left: 15px; right: 0; height: 3px;
+  background: repeating-linear-gradient(90deg, var(--amarillo) 0 4px, transparent 4px 14px);
+  transform: scaleX(0); transform-origin: left; transition: transform 1.6s ease .2s;
+}
+.camino.visible::before { transform: scaleX(1); }
+.etapa { position: relative; padding-top: 52px; }
+.etapa__punto { position: absolute; top: 0; left: 0; width: 33px; height: 33px; border-radius: 50%; background: var(--azul); border: 3px solid var(--amarillo); transform: scale(0); transition: transform .5s cubic-bezier(.3,1.6,.5,1); transition-delay: calc(var(--i) * .35s + .3s); }
+.etapa__punto::after { content: ''; position: absolute; inset: 7px; border-radius: 50%; background: var(--amarillo); }
+.camino.visible .etapa__punto { transform: scale(1); }
+.etapa h3 { font-size: 30px; text-transform: uppercase; color: var(--amarillo); margin-bottom: 8px; }
+.etapa p { color: var(--claro); }
+
+.clase { margin-top: clamp(56px, 7vw, 88px); padding-top: clamp(40px, 5vw, 56px); border-top: 1px solid var(--azul-3); }
+.clase__titulo { font-size: clamp(24px, 3vw, 32px); text-transform: uppercase; margin-bottom: 28px; }
+.clase__grid { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 18px; }
+.clase__item { display: flex; gap: 14px; align-items: flex-start; background: var(--azul-2); border-radius: var(--radio); padding: 22px; }
+.clase__item > svg { flex: none; color: var(--amarillo); }
+.clase__item strong { display: block; font-size: 17px; margin-bottom: 4px; }
+.clase__item p { color: var(--claro); font-size: 15px; }
+
+@media (max-width: 1000px) {
+  .clase__grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+}
+@media (max-width: 760px) {
+  .camino { grid-template-columns: 1fr; gap: 30px; }
+  .camino::before { top: 15px; bottom: 0; left: 15px; right: auto; width: 3px; height: auto; background: repeating-linear-gradient(180deg, var(--amarillo) 0 4px, transparent 4px 14px); transform: scaleY(0); transform-origin: top; }
+  .camino.visible::before { transform: scaleY(1); }
+  .etapa { padding-top: 0; padding-left: 56px; }
+}
+@media (max-width: 540px) { .clase__grid { grid-template-columns: 1fr; } }

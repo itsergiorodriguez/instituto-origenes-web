@@ -1,0 +1,27 @@
+.nav { position: fixed; inset: 0 0 auto; z-index: 50; transition: background .3s ease, box-shadow .3s ease; }
+.nav--solida { background: rgba(0, 23, 42, .92); backdrop-filter: blur(10px); box-shadow: 0 10px 30px -18px rgba(0,0,0,.6); }
+.nav__fila { display: flex; align-items: center; justify-content: space-between; gap: 20px; height: 76px; }
+.nav__marca { display: flex; align-items: center; gap: 12px; text-decoration: none; color: #fff; font: 600 21px/1 var(--f-titulo); letter-spacing: .06em; text-transform: uppercase; }
+.nav__marca img { width: 44px; height: 44px; }
+.nav__marca small { display: block; font-size: 10px; letter-spacing: .3em; color: var(--claro); margin-bottom: 3px; }
+.nav__links { display: flex; align-items: center; gap: 26px; }
+.nav__links a:not(.btn) { color: #fff; text-decoration: none; font-weight: 700; font-size: 15px; position: relative; padding-block: 6px; }
+.nav__links a:not(.btn)::after { content: ''; position: absolute; left: 0; right: 100%; bottom: 0; height: 2px; background: var(--amarillo); transition: right .25s ease; }
+.nav__links a:not(.btn):hover::after { right: 0; }
+.nav__cta { min-height: 44px; padding: 0 20px; font-size: 15px; }
+.nav__menu { display: none; background: none; border: 0; color: #fff; cursor: pointer; width: 44px; height: 44px; align-items: center; justify-content: center; }
+
+@media (max-width: 960px) {
+  .nav__menu { display: inline-flex; }
+  .nav__links {
+    position: absolute; top: 76px; left: 0; right: 0;
+    flex-direction: column; align-items: stretch; gap: 0;
+    background: var(--azul); padding: 8px max(5vw, 18px) 24px;
+    border-top: 1px solid var(--azul-3);
+    transform: translateY(-12px); opacity: 0; pointer-events: none;
+    transition: opacity .25s ease, transform .25s ease;
+  }
+  .nav__links--abierto { transform: none; opacity: 1; pointer-events: auto; }
+  .nav__links a:not(.btn) { padding: 14px 0; border-bottom: 1px solid var(--azul-3); font-size: 17px; }
+  .nav__cta { margin-top: 18px; justify-content: center; }
+}

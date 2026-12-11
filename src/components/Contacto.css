@@ -1,0 +1,22 @@
+.contacto { overflow: hidden; }
+.contacto::before { content: ''; position: absolute; left: 50%; top: 50%; width: 900px; height: 900px; transform: translate(-50%, -50%); border-radius: 50%; background: radial-gradient(circle, rgba(255,192,0,.12), transparent 60%); }
+.contacto__caja { position: relative; text-align: center; max-width: 820px; }
+.contacto__caja h2 { font-size: clamp(40px, 6vw, 72px); }
+.contacto__caja > p { margin-top: 18px; font-size: 19px; color: var(--claro); }
+.contacto__botones { display: flex; flex-wrap: wrap; justify-content: center; gap: 14px; margin-top: 34px; }
+.contacto__lugar { display: inline-flex; align-items: center; gap: 8px; margin-top: 28px; color: var(--claro); font-weight: 700; }
+.contacto__lugar svg { color: var(--amarillo); }
+
+.footer { background: #000f1c; color: var(--claro); padding: 36px 0; }
+.footer__fila { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 20px; }
+.footer__marca { display: flex; align-items: center; gap: 14px; }
+.footer__marca p { color: #fff; font: 600 18px/1.2 var(--f-titulo); text-transform: uppercase; letter-spacing: .04em; }
+.footer__marca span { font: 600 13px var(--f-texto); color: var(--claro); text-transform: none; letter-spacing: 0; }
+.footer nav { display: flex; flex-wrap: wrap; gap: 8px 22px; }
+.footer nav a { text-decoration: none; font-size: 15px; font-weight: 600; }
+.footer nav a:hover { color: var(--amarillo); }
+.footer__copy { font-size: 14px; }
+
+.wa-flotante { position: fixed; right: 20px; bottom: 20px; z-index: 60; width: 62px; height: 62px; border-radius: 50%; display: grid; place-items: center; background: #25d366; color: #fff; box-shadow: 0 14px 30px -10px rgba(0,0,0,.5); transition: transform .2s ease; animation: aparecer .6s ease 1.2s both; }
+.wa-flotante:hover { transform: scale(1.08); }
+@keyframes aparecer { from { opacity: 0; transform: scale(.4); } to { opacity: 1; transform: none; } }

@@ -1,0 +1,86 @@
+/* ============================================================
+   ESTILOS GLOBALES — Instituto Orígenes
+   Paleta tomada del logo y del Instagram:
+   azul noche (fondo principal), amarillo (acento) y crema (fondo claro).
+   Cambiando una variable acá, cambia en TODA la página.
+   ============================================================ */
+@import url('https://fonts.googleapis.com/css2?family=Oswald:wght@500;600;700&family=Nunito+Sans:opsz,wght@6..12,400;6..12,600;6..12,700;6..12,800&family=Caveat+Brush&display=swap');
+
+:root {
+  --azul: #00172a;          /* azul del logo */
+  --azul-2: #0a2540;        /* azul un poco más claro para tarjetas */
+  --azul-3: #14324f;        /* bordes sobre azul */
+  --amarillo: #ffc000;      /* amarillo de los botones */
+  --amarillo-2: #f5b620;    /* dorado del logo */
+  --crema: #fbf9f5;         /* fondo claro */
+  --crema-2: #f1ece2;       /* crema más oscuro para tarjetas */
+  --tinta: #0d1b2a;         /* texto sobre crema */
+  --gris: #5b6675;          /* texto secundario sobre crema */
+  --claro: #dce6f0;         /* texto secundario sobre azul */
+
+  --f-titulo: 'Oswald', 'Arial Narrow', Impact, sans-serif;
+  --f-texto: 'Nunito Sans', 'Segoe UI', Helvetica, Arial, sans-serif;
+  --f-mano: 'Caveat Brush', 'Comic Sans MS', cursive;
+
+  --ancho: 1200px;
+  --radio: 18px;
+  color-scheme: light;
+}
+
+*, *::before, *::after { box-sizing: border-box; min-width: 0; }
+html { scroll-behavior: smooth; scroll-padding-top: 80px; }
+body {
+  margin: 0;
+  background: var(--crema);
+  color: var(--tinta);
+  font: 17px/1.6 var(--f-texto);
+  overflow-x: clip;
+  -webkit-font-smoothing: antialiased;
+}
+img, svg { max-width: 100%; display: block; }
+a { color: inherit; }
+h1, h2, h3 { font-family: var(--f-titulo); line-height: 1.05; letter-spacing: -0.01em; margin: 0; text-wrap: balance; }
+h2 { font-size: clamp(34px, 5vw, 52px); text-transform: uppercase; }
+h3 { font-size: 22px; font-weight: 600; }
+p { margin: 0; }
+
+/* Contenedor y bandas (cada sección es una banda de color a todo el ancho) */
+.contenedor { max-width: var(--ancho); margin: 0 auto; padding-inline: max(5vw, 18px); }
+.banda { padding-block: clamp(64px, 9vw, 120px); position: relative; }
+.banda--azul { background: var(--azul); color: #fff; }
+.banda--crema { background: var(--crema); }
+.banda--crema2 { background: var(--crema-2); }
+.banda--amarillo { background: var(--amarillo); color: var(--azul); }
+
+/* Encabezado de sección */
+.encabezado { max-width: 760px; margin-bottom: clamp(36px, 5vw, 56px); }
+.encabezado p { margin-top: 16px; font-size: 18px; color: var(--gris); }
+.banda--azul .encabezado p { color: var(--claro); }
+.mano { font-family: var(--f-mano); color: var(--amarillo); text-transform: none; font-weight: 400; }
+.banda--crema .mano, .banda--crema2 .mano { color: #e0a800; }
+
+/* Botones */
+.btn {
+  display: inline-flex; align-items: center; gap: 10px;
+  min-height: 52px; padding: 0 26px; border-radius: 999px;
+  font: 800 16px var(--f-texto); text-decoration: none; cursor: pointer;
+  border: 2px solid transparent;
+  transition: transform .2s ease, box-shadow .2s ease, background .2s ease;
+}
+.btn:hover { transform: translateY(-2px); }
+.btn:focus-visible { outline: 3px solid var(--amarillo); outline-offset: 3px; }
+.btn--amarillo { background: var(--amarillo); color: var(--azul); box-shadow: 0 8px 24px -10px rgba(255, 192, 0, .8); }
+.btn--amarillo:hover { box-shadow: 0 14px 30px -10px rgba(255, 192, 0, .9); }
+.btn--borde { border-color: rgba(255,255,255,.35); color: #fff; }
+.btn--borde:hover { border-color: #fff; }
+.btn--azul { background: var(--azul); color: #fff; }
+
+/* Aparición suave al hacer scroll (la controla el hook useReveal) */
+.reveal { opacity: 0; transform: translateY(28px); transition: opacity .7s ease, transform .7s ease; }
+.reveal.visible { opacity: 1; transform: none; }
+
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after { animation: none !important; transition: none !important; }
+  .reveal { opacity: 1; transform: none; }
+  html { scroll-behavior: auto; }
+}

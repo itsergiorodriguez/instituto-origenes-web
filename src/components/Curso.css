@@ -1,0 +1,30 @@
+.curso { display: grid; grid-template-columns: minmax(0, 1.4fr) minmax(0, 1fr); gap: clamp(28px, 4vw, 56px); align-items: start; }
+.materias { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 16px; }
+.materia { display: flex; gap: 16px; align-items: flex-start; background: #fff; border: 1px solid #ece6da; border-radius: var(--radio); padding: 22px; transition: border-color .3s ease, transform .3s ease, opacity .7s ease; }
+.materia:hover { border-color: var(--amarillo); transform: translateY(-4px); }
+.materia__icono { flex: none; width: 54px; height: 54px; border-radius: 50%; display: grid; place-items: center; background: var(--amarillo); color: var(--azul); }
+.materia h3 { color: var(--azul); margin-bottom: 4px; }
+.materia p { color: var(--gris); font-size: 15px; }
+.materia--opcional { border-style: dashed; background: transparent; }
+.materia--opcional .materia__icono { background: var(--crema-2); }
+
+/* Ficha del curso, como un ticket */
+.ficha { position: sticky; top: 100px; background: var(--azul); color: #fff; border-radius: 24px; padding: 34px 30px; box-shadow: 0 30px 60px -30px rgba(0, 23, 42, .8); overflow: hidden; }
+.ficha::before { content: ''; position: absolute; inset: 0 0 auto; height: 6px; background: repeating-linear-gradient(90deg, var(--amarillo) 0 18px, transparent 18px 28px); }
+.ficha__sello { display: inline-block; background: var(--amarillo); color: var(--azul); font-weight: 800; font-size: 13px; padding: 5px 12px; border-radius: 999px; margin-bottom: 18px; }
+.ficha h3 { font-size: 30px; text-transform: uppercase; line-height: 1.05; }
+.ficha__datos { list-style: none; padding: 0; margin: 26px 0; display: grid; gap: 4px; }
+.ficha__datos li { display: grid; grid-template-columns: 24px 1fr auto; gap: 12px; align-items: center; padding: 12px 0; border-bottom: 1px dashed var(--azul-3); }
+.ficha__datos svg { color: var(--amarillo); }
+.ficha__datos span { color: var(--claro); }
+.ficha__datos strong { white-space: nowrap; }
+.ficha__chips { display: flex; flex-wrap: wrap; gap: 8px; }
+.ficha__chips span { font-size: 14px; font-weight: 700; padding: 6px 12px; border-radius: 999px; border: 1px solid var(--azul-3); background: var(--azul-2); }
+.ficha__estado { display: flex; align-items: center; gap: 8px; margin-top: 22px; color: var(--claro); font-size: 15px; }
+.ficha__btn { width: 100%; justify-content: center; margin-top: 18px; }
+
+@media (max-width: 960px) {
+  .curso { grid-template-columns: 1fr; }
+  .ficha { position: static; }
+}
+@media (max-width: 560px) { .materias { grid-template-columns: 1fr; } }

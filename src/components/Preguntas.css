@@ -1,0 +1,12 @@
+.preguntas { display: grid; grid-template-columns: minmax(0, .8fr) minmax(0, 1.2fr); gap: clamp(28px, 5vw, 64px); align-items: start; }
+.acordeon { display: grid; gap: 12px; }
+.acordeon details { background: #fff; border: 1px solid #ece6da; border-radius: 16px; transition: border-color .25s ease; }
+.acordeon details[open] { border-color: var(--amarillo); }
+.acordeon summary { list-style: none; cursor: pointer; display: flex; justify-content: space-between; align-items: center; gap: 16px; padding: 20px 22px; font-weight: 800; font-size: 18px; color: var(--azul); min-height: 44px; }
+.acordeon summary::-webkit-details-marker { display: none; }
+.acordeon summary svg { flex: none; transition: transform .25s ease; color: var(--azul); background: var(--amarillo); border-radius: 50%; padding: 3px; width: 28px; height: 28px; }
+.acordeon details[open] summary svg { transform: rotate(45deg); }
+.acordeon summary:focus-visible { outline: 3px solid var(--amarillo); outline-offset: 2px; border-radius: 16px; }
+.acordeon details p { padding: 0 22px 22px; color: var(--gris); }
+
+@media (max-width: 860px) { .preguntas { grid-template-columns: 1fr; } }

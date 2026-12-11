@@ -1,0 +1,14 @@
+.motivos { overflow: hidden; }
+.motivos::before { content: ''; position: absolute; inset: 0; background-image: radial-gradient(rgba(255,255,255,.06) 1.5px, transparent 1.5px); background-size: 26px 26px; pointer-events: none; }
+.motivos .contenedor { position: relative; }
+.motivos__grid { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 18px; }
+.motivo { background: var(--azul-2); border: 1px solid var(--azul-3); border-radius: var(--radio); padding: 28px 24px; transition: transform .3s ease, border-color .3s ease, opacity .7s ease; }
+.motivo:hover { transform: translateY(-6px); border-color: rgba(255,192,0,.5); }
+.motivo > svg { color: var(--amarillo); margin-bottom: 18px; }
+.motivo h3 { font-size: 21px; margin-bottom: 10px; }
+.motivo p { color: var(--claro); font-size: 16px; }
+.motivos__cierre { margin-top: 44px; display: flex; align-items: center; justify-content: center; gap: 14px; text-align: center; font: 400 clamp(26px, 3.4vw, 38px)/1.2 var(--f-mano); color: var(--amarillo); }
+.motivos__cierre svg { flex: none; }
+
+@media (max-width: 1000px) { .motivos__grid { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+@media (max-width: 560px) { .motivos__grid { grid-template-columns: 1fr; } }
