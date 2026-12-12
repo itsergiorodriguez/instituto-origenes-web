@@ -51,7 +51,7 @@ export const motivos = [
 
 // Para quién es el curso
 export const perfiles = [
-  { icono: 'school', titulo: 'Estás terminando el secundario', texto: 'Cursás 5.º año y querés llegar al ingreso con los temas firmes, sin improvisar.' },
+  { icono: 'school', titulo: 'Estás terminando el secundario', texto: 'Cursás los dos últimos años: 5.º y 6.º, o 6.º y 7.º si vas a una técnica. Querés llegar al ingreso con los temas firmes, sin improvisar.' },
   { icono: 'grad', titulo: 'Ya terminaste', texto: 'Egresaste hace poco y sabés que necesitás reforzar antes de empezar tu carrera.' },
   { icono: 'adult', titulo: 'Querés retomar', texto: 'Pasaron años desde el secundario y hoy es tu momento de empezar una carrera.' },
 ]
@@ -136,7 +136,7 @@ export const experiencias = [
 ]
 
 export const preguntas = [
-  { p: '¿A quién está dirigido el curso?', r: 'A quienes están terminando el secundario, a egresados que quieren reforzar y a adultos que quieren empezar una carrera de ciencias.' },
+  { p: '¿A quién está dirigido el curso?', r: 'A quienes cursan los dos últimos años del secundario (5.º y 6.º, o 6.º y 7.º en las técnicas), a egresados que quieren reforzar y a adultos que quieren empezar una carrera de ciencias.' },
   { p: '¿Puedo hacerlo si terminé el secundario hace años?', r: 'Sí. La edad no importa: armamos la base desde los contenidos fundamentales para que llegues bien al ingreso.' },
   { p: '¿Me sirve para cualquier universidad?', r: 'Sí. No preparamos para una carrera o universidad puntual: damos la base de ciencias que piden todos los ingresos de carreras científicas.' },
   { p: '¿Qué materias se dan?', r: 'Matemática, Física y Química. Biología según la carrera que elijas: consultá disponibilidad.' },
