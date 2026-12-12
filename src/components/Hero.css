@@ -58,3 +58,7 @@
   .hero__botones .btn { width: 100%; justify-content: center; }
 }
 @media (max-width: 520px) { .hero__etiqueta { font-size: 12.5px; } }
+
+/* "Para jóvenes y adultos" lleva a la sección "¿Para quién es?" */
+.hero__enlace { display: inline-flex; align-items: center; gap: 8px; color: inherit; text-decoration: underline; text-decoration-color: rgba(255,192,0,.6); text-underline-offset: 4px; transition: color .2s ease; }
+.hero__enlace:hover { color: var(--amarillo); }

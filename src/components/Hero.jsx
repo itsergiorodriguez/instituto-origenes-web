@@ -54,7 +54,7 @@ export default function Hero() {
           <ul className="hero__datos">
             <li><Users size={18} aria-hidden="true" /> Grupos reducidos</li>
             <li><MapPin size={18} aria-hidden="true" /> Clases presenciales</li>
-            <li><Sparkles size={18} aria-hidden="true" /> Para chicos y adultos</li>
+            <li><a href="#para-quien" className="hero__enlace"><Sparkles size={18} aria-hidden="true" /> Para jóvenes y adultos</a></li>
           </ul>
         </div>
 

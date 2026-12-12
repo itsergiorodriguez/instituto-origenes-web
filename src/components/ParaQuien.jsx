@@ -7,11 +7,11 @@ import './ParaQuien.css'
 
 export default function ParaQuien() {
   return (
-    <section className="banda banda--crema2">
+    <section id="para-quien" className="banda banda--crema2">
       <div className="contenedor">
         <div className="encabezado reveal">
           <h2>¿Para quién es <span className="mano">Orígenes?</span></h2>
-          <p>Para chicos y adultos con el mismo objetivo: entrar a la universidad.</p>
+          <p>Para jóvenes y adultos con el mismo objetivo: entrar a la universidad.</p>
         </div>
 
         <div className="perfiles">

@@ -11,7 +11,7 @@ export default function Motivos() {
       <div className="contenedor">
         <div className="encabezado reveal">
           <h2>La secundaria y la universidad <span className="mano">no son lo mismo</span></h2>
-          <p>Por eso tantos chicos y adultos llegan al ingreso sintiendo que su base no alcanza.</p>
+          <p>Por eso tantos jóvenes y adultos llegan al ingreso sintiendo que su base no alcanza.</p>
         </div>
 
         <div className="motivos__grid">

@@ -25,20 +25,20 @@ export const navegacion = [
   { id: 'preguntas', texto: 'Preguntas' },
 ]
 
-// Comparación: lo que hacen otros cursos vs. Orígenes
-export const comparacion = {
-  otros: [
-    'Te preparan para una carrera puntual',
-    'Te preparan para una sola universidad',
-    'Memorizás ejercicios tipo examen',
-    'Cursos masivos, poca atención',
-  ],
-  origenes: [
+// Lo que distingue a Orígenes (sin compararse con nadie)
+export const diferencial = {
+  titulo: 'Mucho más que prepararte',
+  tituloMano: 'para el ingreso',
+  bajada: 'En Orígenes construimos las bases científicas y desarrollamos las herramientas de razonamiento y aprendizaje que vas a necesitar durante tu carrera universitaria.',
+  puntos: [
     'La base de ciencias que sirve para cualquier carrera',
     'Llegás preparado a la universidad que elijas',
     'Entendés los temas, no los repetís',
+    'Aprendés a reconocer y corregir tus propios errores',
     'Grupos reducidos con seguimiento real',
   ],
+  lema: 'Aprendés a pensar.',
+  lema2: 'Aprendés a aprender.',
 }
 
 // Por qué hace falta prepararse (del posteo de Instagram)
