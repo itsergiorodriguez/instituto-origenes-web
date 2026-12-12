@@ -1,0 +1,11 @@
+{
+  // Configuración para publicar en Cloudflare
+  "name": "instituto-origenes-web",
+  "compatibility_date": "2026-12-01",
+  "assets": {
+    // Carpeta que genera "npm run build"
+    "directory": "./dist",
+    // Si alguien entra a una ruta que no existe, muestra la página principal
+    "not_found_handling": "single-page-application"
+  }
+}
