@@ -57,24 +57,19 @@ export const perfiles = [
 ]
 
 // Materias del curso — cada una se muestra en su solapa,
-// presentada por el científico con la pose indicada.
-// pose: saludo | eureka | tubo | pizarron | lupa | iman
-// ayudante: true = aparece Patito Mat al lado
+// presentada por Patito Mat con un accesorio de la materia.
 export const materias = [
   {
     id: 'matematica',
     nombre: 'Matemática',
-    pose: 'eureka',
-    frase: '¡La matemática es el idioma de todas las ciencias!',
+    frase: '¡Soy un 2: los números son lo mío!',
     detalle: 'La herramienta que vas a usar en Física, en Química y en toda la carrera.',
     temas: ['Números y operaciones', 'Álgebra y ecuaciones', 'Funciones y gráficos', 'Trigonometría'],
     pizarron: ['f(x) = 2x + 1', 'x² − 5x + 6 = 0'],
-    ayudante: true,
   },
   {
     id: 'fisica',
     nombre: 'Física',
-    pose: 'iman',
     frase: '¿Por qué se mueven las cosas? ¡Vamos a descubrirlo!',
     detalle: 'Entendemos el porqué de cada fórmula, sin memorizar.',
     temas: ['Magnitudes y unidades', 'Cinemática', 'Dinámica y fuerzas', 'Trabajo y energía'],
@@ -83,7 +78,6 @@ export const materias = [
   {
     id: 'quimica',
     nombre: 'Química',
-    pose: 'tubo',
     frase: 'Todo lo que te rodea está hecho de química.',
     detalle: 'De qué está hecha la materia y cómo se transforma.',
     temas: ['Estructura atómica', 'Tabla periódica', 'Uniones químicas', 'Reacciones y estequiometría'],
@@ -92,7 +86,6 @@ export const materias = [
   {
     id: 'biologia',
     nombre: 'Biología',
-    pose: 'lupa',
     frase: 'La vida, vista de cerca, es fascinante.',
     detalle: 'Según la carrera que elijas. Consultá disponibilidad.',
     temas: ['La célula', 'Biomoléculas', 'Genética básica', 'Funciones vitales'],

@@ -1,0 +1,13 @@
+/* Animaciones de Patito Mat */
+.patito { overflow: visible; }
+.patito__cuerpo { transform-box: fill-box; transform-origin: bottom center; animation: patitoBalanceo 3s ease-in-out infinite; }
+.patito__ojo { transform-box: fill-box; transform-origin: center; animation: patitoParpadeo 4s infinite; }
+.patito__extra { transform-box: fill-box; transform-origin: center; animation: patitoFlotar 2.6s ease-in-out infinite; }
+.patito .burbuja { animation: patitoBurbuja 2.4s ease-in infinite; }
+.patito .b2 { animation-delay: .8s; }
+.patito .b3 { animation-delay: 1.6s; }
+
+@keyframes patitoBalanceo { 0%, 100% { transform: rotate(-2deg); } 50% { transform: rotate(2deg) translateY(-4px); } }
+@keyframes patitoParpadeo { 0%, 92%, 100% { transform: scaleY(1); } 96% { transform: scaleY(.1); } }
+@keyframes patitoFlotar { 0%, 100% { transform: translateY(0); } 50% { transform: translateY(-8px); } }
+@keyframes patitoBurbuja { 0% { transform: translateY(0); opacity: 1; } 100% { transform: translateY(-40px); opacity: 0; } }

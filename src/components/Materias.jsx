@@ -1,9 +1,9 @@
 // ============================================================
-//  Materias — solapas con el científico presentando cada materia
+//  Materias — solapas con Patito Mat presentando cada materia
 //  ------------------------------------------------------------
 //  - Los textos salen de "materias" en site.js.
 //  - "activa" guarda qué solapa está elegida (estado de React).
-//  - Al cambiar de solapa, el científico entra con una animación
+//  - Al cambiar de solapa, Patito entra con una animación
 //    (la clave key={m.id} hace que React lo vuelva a dibujar).
 // ============================================================
 import { useRef, useState } from 'react'
@@ -12,15 +12,6 @@ import Patito from './Patito'
 import { materias } from '../data/site'
 import './Materias.css'
 
-// Las 6 poses del científico (imágenes en src/assets/cientifico)
-import saludo from '../assets/cientifico/cientifico-saludo.webp'
-import eureka from '../assets/cientifico/cientifico-eureka.webp'
-import tubo from '../assets/cientifico/cientifico-tubo.webp'
-import pizarron from '../assets/cientifico/cientifico-pizarron.webp'
-import lupa from '../assets/cientifico/cientifico-lupa.webp'
-import iman from '../assets/cientifico/cientifico-iman.webp'
-
-const poses = { saludo, eureka, tubo, pizarron, lupa, iman }
 const iconos = { matematica: Sigma, fisica: Orbit, quimica: FlaskConical, biologia: Dna }
 
 export default function Materias() {
@@ -41,8 +32,8 @@ export default function Materias() {
     <section id="materias" className="banda banda--azul materias-sec">
       <div className="contenedor">
         <div className="encabezado reveal">
-          <h2>Las materias, <span className="mano">contadas por el profe</span></h2>
-          <p>Elegí una materia y descubrí qué repasamos para que llegues con base al ingreso.</p>
+          <h2>Las materias, <span className="mano">con Patito Mat</span></h2>
+          <p>Elegí una materia y Patito Mat te cuenta qué repasamos para que llegues con base al ingreso.</p>
         </div>
 
         <div className="solapas reveal" role="tablist" aria-label="Materias" onKeyDown={alTeclado}>
@@ -73,9 +64,9 @@ export default function Materias() {
           id="panel-materia"
           aria-labelledby={`solapa-${m.id}`}
         >
-          <div className="panel__profe" key={`profe-${m.id}`}>
+          <div className="panel__patito" key={`patito-${m.id}`}>
             <p className="panel__globo">{m.frase}</p>
-            <img src={poses[m.pose] || saludo} alt={`El profe de Orígenes presentando ${m.nombre}`} width="320" height="592" />
+            <Patito size={230} accesorio={m.id} />
           </div>
 
           <div className="panel__info" key={`info-${m.id}`}>
@@ -91,12 +82,6 @@ export default function Materias() {
               <p className="pizarron__formulas">
                 {m.pizarron.map((f, i) => <span key={f} className={i % 2 ? 'amarilla' : ''}>{f}</span>)}
               </p>
-              {m.ayudante && (
-                <div className="ayudante">
-                  <p className="ayudante__globo">¡Yo te ayudo con los números!</p>
-                  <Patito size={96} />
-                </div>
-              )}
             </div>
           </div>
         </div>
